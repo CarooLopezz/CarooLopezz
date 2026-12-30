@@ -33,19 +33,29 @@ Me gusta transformar ideas en soluciones que funcionen, sean claras y resulten f
 
 ## 🚀 Proyectos destacados
 
-### 🚗 Plataforma de servicios mecánicos · 🔒 Proyecto privado
+**🚗 Plataforma de servicios mecánicos** · 🔒 Proyecto privado
+
 Conecta a personas que tienen un problema con su auto con mecánicos que pueden resolverlo.
 - El usuario carga su vehículo y describe la rotura
 - Los mecánicos cuentan con un sistema de calificaciones
 - El cliente compara y elige con quién reparar su auto
 
-### 📦 Sistema de ventas y stock · 🔒 Proyecto privado
+<br>
+
+**📦 Sistema de ventas y stock** · 🔒 Proyecto privado
+
 Permite registrar ventas y controlar el stock desde un solo lugar.
-- Carga de datos desde archivos de Excel, sin tener que ingresarlos uno por uno
+- Carga de datos desde archivos de Excel
 - ABM completo: altas, bajas y modificaciones de registros
 
-### 🤖 Proyecto de inteligencia artificial · 🔒 Proyecto privado
-Desarrollo de una solución basada en inteligencia artificial.
+<br>
+
+**🤖 Plataforma de inteligencia artificial** · 🔒 Proyecto privado
+
+Reúne distintas inteligencias artificiales en un mismo lugar para ayudar a las personas a crear soluciones digitales e impulsar sus emprendimientos.
+- Acceso a varias IAs desde una sola aplicación
+- Pensada para resolver necesidades digitales concretas
+- Orientada a personas que quieren iniciar o mejorar su emprendimiento
 
 > El código de estos proyectos es privado. Puedo contar más sobre mi trabajo en una entrevista.
 
