@@ -4,7 +4,7 @@
 
 ## Sobre mí
 
-¡Hola! Soy Carolina Lopez, Técnica Superior en Desarrollo de Software. En este perfil vas a encontrar mis proyectos y repositorios.
+Me gusta transformar ideas en soluciones que funcionen, sean claras y resulten fáciles de usar. En este perfil vas a encontrar mis proyectos y repositorios: trabajos terminados, prácticas y cosas que voy construyendo mientras sigo aprendiendo.
 
 <!-- CONTACTO: completá los datos y borrá esta línea y la línea de cierre para que se vea
 
